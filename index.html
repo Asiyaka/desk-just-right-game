@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>桌面刚刚好</title>
+  <link rel="stylesheet" href="style.css?v=5" />
+</head>
+<body>
+<main class="app">
+  <header class="header"><button id="backBtn">‹</button><strong id="levelLabel">选择关卡</strong><button id="menuBtn">⋮</button></header>
+  <section id="levelScreen" class="levels"><div class="cover"><span>✦</span><h1>桌面刚刚好</h1><p>把一切放到恰到好处</p></div><h2>选择整理任务</h2><div id="levelList"></div></section>
+  <section id="gameScreen" class="hidden">
+    <div class="rule"><b id="ruleTitle"></b><span id="ruleText"></span></div>
+    <div id="canvas" class="canvas" aria-label="整理场景"><div class="paper paper-a"></div><div class="paper paper-b"></div><div id="cat" class="cat hidden">🐈</div></div>
+    <div class="controls"><button id="hintBtn">💡 提示 <i id="hintCount">3</i></button><button id="rotateBtn" disabled>↻ 旋转</button><button id="undoBtn">↶ 撤销</button><button id="resetBtn">重新开始</button></div>
+    <div class="status"><div class="progress"><span id="progressFill"></span></div><b><span id="score">0</span> 分</b></div><p id="message">观察桌面，找出它的整理规律</p>
+  </section>
+  <section id="result" class="modal hidden"><div><div id="stars">★★★</div><h2>整理完成</h2><p id="resultText"></p><button id="nextBtn" class="primary">下一关</button><button id="levelsBtn" class="link">关卡列表</button></div></section>
+</main><script src="game.js?v=5"></script>
+</body></html>
