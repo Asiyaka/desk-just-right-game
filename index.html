@@ -13,7 +13,7 @@
   <section id="gameScreen" class="hidden">
     <div class="rule"><b id="ruleTitle"></b><span id="ruleText"></span></div>
     <div id="canvas" class="canvas" aria-label="整理场景"><div class="paper paper-a"></div><div class="paper paper-b"></div><div id="cat" class="cat hidden">🐈</div></div>
-    <div class="controls"><button id="hintBtn">💡 提示 <i id="hintCount">3</i></button><button id="rotateBtn" disabled>↻ 旋转</button><button id="undoBtn">↶ 撤销</button><button id="resetBtn">重新开始</button></div>
+    <div class="controls"><button id="hintBtn">💡 提示 <i id="hintCount">3</i></button><button id="rotateBtn" disabled>↻ 微调 15°</button><input id="angleRange" type="range" min="0" max="359" value="0" disabled aria-label="自由旋转角度"><button id="undoBtn">↶ 撤销</button><button id="resetBtn">重新开始</button></div>
     <div class="status"><div class="progress"><span id="progressFill"></span></div><b><span id="score">0</span> 分</b></div><p id="message">观察桌面，找出它的整理规律</p>
   </section>
   <section id="result" class="modal hidden"><div><div id="stars">★★★</div><h2>整理完成</h2><p id="resultText"></p><button id="nextBtn" class="primary">下一关</button><button id="levelsBtn" class="link">关卡列表</button></div></section>
